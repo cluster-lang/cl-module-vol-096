@@ -1,0 +1,10 @@
+// cl-micro-consistent-hash-stage-3597: Test Suite
+import "../mch_3597.zk"
+
+fn test_run():
+    res := vnode_hash_3597(1, 2)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-consistent-hash-stage-3597!")

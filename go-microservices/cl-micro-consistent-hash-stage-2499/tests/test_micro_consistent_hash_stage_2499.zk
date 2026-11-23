@@ -1,0 +1,10 @@
+// cl-micro-consistent-hash-stage-2499: Test Suite
+import "../mch_2499.zk"
+
+fn test_run():
+    res := vnode_hash_2499(1, 2)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-consistent-hash-stage-2499!")

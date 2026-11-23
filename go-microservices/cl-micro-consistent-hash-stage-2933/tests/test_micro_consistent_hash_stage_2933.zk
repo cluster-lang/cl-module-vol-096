@@ -1,0 +1,10 @@
+// cl-micro-consistent-hash-stage-2933: Test Suite
+import "../mch_2933.zk"
+
+fn test_run():
+    res := vnode_hash_2933(1, 2)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-consistent-hash-stage-2933!")

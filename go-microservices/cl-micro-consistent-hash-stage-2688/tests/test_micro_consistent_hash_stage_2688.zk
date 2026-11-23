@@ -1,0 +1,10 @@
+// cl-micro-consistent-hash-stage-2688: Test Suite
+import "../mch_2688.zk"
+
+fn test_run():
+    res := vnode_hash_2688(1, 2)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-consistent-hash-stage-2688!")
